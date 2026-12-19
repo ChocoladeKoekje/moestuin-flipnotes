@@ -1,0 +1,85 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #111827;
+  color: #f3f4f6;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.feedback {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #1f4e3d;
+  color: #ecfdf5;
+  font-size: 0.9rem;
+}
+
+.composer,
+.note-card,
+.upcoming {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+textarea,
+select,
+button {
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #111827;
+  color: #f3f4f6;
+  padding: 8px 10px;
+}
+
+.selectors,
+.actions,
+.note-actions,
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.stamps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip.active {
+  background: #1f4e3d;
+  border-color: #34d399;
+}
+
+.day-group {
+  display: grid;
+  gap: 8px;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
